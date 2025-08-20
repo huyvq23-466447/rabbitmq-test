@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: rabbitmq-test
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+app:
+  rabbit:
+    exchange: demo.exchange
+    queue: demo.queue
+    routingKey: demo.key
+
+server:
+  port: 8080
